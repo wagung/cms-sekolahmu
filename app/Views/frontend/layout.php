@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title><?= esc($title ?? 'SMA Negeri 9 Balikpapan') ?></title>
+    <title><?= esc($title ?? 'SMA NEGERI 20 BALIKPAPAN') ?></title>
     <meta name="description" content="<?= esc($settings['school_tagline'] ?? 'Website Resmi Sekolah') ?>">
     <meta name="generator" content="CMS Sekolahmu">
     <link rel="icon" type="image/x-icon" href="<?= base_url('favicon.ico?v=2') ?>">

@@ -26,7 +26,7 @@ class FrontendController extends BaseController
 
         $shared = SchoolData::getSharedData();
         return array_merge($shared, [
-            'title'      => $title . ' - ' . ($shared['settings']['school_name'] ?? 'SMA Negeri 9 Balikpapan'),
+            'title'      => $title . ' - ' . ($shared['settings']['school_name'] ?? 'SMA NEGERI 20 BALIKPAPAN'),
             'activeMenu' => $activeMenu,
         ]);
     }
@@ -105,7 +105,7 @@ class FrontendController extends BaseController
                 'badge_style'  => '',
                 'icon'         => 'bi-images',
                 'title'        => $al['title'],
-                'excerpt'      => mb_strimwidth((string) ($al['description'] ?: 'Album dokumentasi foto kegiatan SMA Negeri 9 Balikpapan.'), 0, 170, '...'),
+                'excerpt'      => mb_strimwidth((string) ($al['description'] ?: 'Album dokumentasi foto kegiatan SMA NEGERI 20 BALIKPAPAN.'), 0, 170, '...'),
                 'thumbnail'    => $al['cover_image'] ?: 'assets/img/slider-2.svg',
                 'youtube_id'   => null,
                 'url'          => base_url('galeri-foto/' . $al['slug']),
@@ -124,7 +124,7 @@ class FrontendController extends BaseController
                 'badge_style'  => '',
                 'icon'         => 'bi-play-btn-fill',
                 'title'        => $vid['title'],
-                'excerpt'      => mb_strimwidth((string) ($vid['description'] ?: 'Video dokumentasi kegiatan SMA Negeri 9 Balikpapan.'), 0, 170, '...'),
+                'excerpt'      => mb_strimwidth((string) ($vid['description'] ?: 'Video dokumentasi kegiatan SMA NEGERI 20 BALIKPAPAN.'), 0, 170, '...'),
                 'thumbnail'    => 'https://i.ytimg.com/vi/' . $vid['youtube_id'] . '/hqdefault.jpg',
                 'youtube_id'   => $vid['youtube_id'],
                 'url'          => base_url('galeri-video'),
@@ -148,7 +148,7 @@ class FrontendController extends BaseController
                     : ($isTt ? 'background:#111111; color:#fff;' : 'background:#32642d; color:#fff;'),
                 'icon'         => $isIg ? 'bi-instagram' : ($isTt ? 'bi-tiktok' : 'bi-share-fill'),
                 'title'        => $sp['title'],
-                'excerpt'      => mb_strimwidth((string) ($sp['caption'] ?: 'Postingan resmi media sosial SMA Negeri 9 Balikpapan.'), 0, 170, '...'),
+                'excerpt'      => mb_strimwidth((string) ($sp['caption'] ?: 'Postingan resmi media sosial SMA NEGERI 20 BALIKPAPAN.'), 0, 170, '...'),
                 'thumbnail'    => $sp['thumbnail'] ?: 'assets/img/news-default.svg',
                 'youtube_id'   => null,
                 'url'          => $sp['post_url'],
@@ -604,7 +604,7 @@ class FrontendController extends BaseController
 
         $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
         $xml .= '<rss version="2.0"><channel>';
-        $xml .= '<title>' . $xmlEsc($shared['settings']['school_name'] ?? 'SMA Negeri 9 Balikpapan') . '</title>';
+        $xml .= '<title>' . $xmlEsc($shared['settings']['school_name'] ?? 'SMA NEGERI 20 BALIKPAPAN') . '</title>';
         $xml .= '<link>' . $xmlEsc(base_url('/')) . '</link>';
         $xml .= '<description>' . $xmlEsc($shared['settings']['school_tagline'] ?? '') . '</description>';
         foreach ($posts as $p) {

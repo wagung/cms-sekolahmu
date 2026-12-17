@@ -33,11 +33,11 @@ class MenuSeeder extends Seeder
         $insert(['parent_id' => null, 'title' => 'Botanical Library & Alumni', 'url' => 'pendaftaran-alumni', 'icon' => null, 'target' => '_self', 'sort_order' => 6, 'status' => 'active']);
 
         $portalSiswaId = $insert(['parent_id' => null, 'title' => 'Portal Siswa', 'url' => '#', 'icon' => null, 'target' => '_self', 'sort_order' => 7, 'status' => 'active']);
-        $insert(['parent_id' => $portalSiswaId, 'title' => 'Pengumuman Kelulusan', 'url' => 'http://pengumuman.sman9-bpp.sch.id', 'icon' => null, 'target' => '_blank', 'sort_order' => 1, 'status' => 'active']);
-        $insert(['parent_id' => $portalSiswaId, 'title' => 'Portal Ujian Berbasis Komputer (CBT)', 'url' => 'https://portal.sman9-bpp.sch.id', 'icon' => null, 'target' => '_blank', 'sort_order' => 2, 'status' => 'active']);
+        $insert(['parent_id' => $portalSiswaId, 'title' => 'Pengumuman Kelulusan', 'url' => 'http://pengumuman.sman20-bpp.sch.id', 'icon' => null, 'target' => '_blank', 'sort_order' => 1, 'status' => 'active']);
+        $insert(['parent_id' => $portalSiswaId, 'title' => 'Portal Ujian Berbasis Komputer (CBT)', 'url' => 'https://portal.sman20-bpp.sch.id', 'icon' => null, 'target' => '_blank', 'sort_order' => 2, 'status' => 'active']);
 
         $portalGuruId = $insert(['parent_id' => null, 'title' => 'Portal Guru', 'url' => '#', 'icon' => null, 'target' => '_self', 'sort_order' => 8, 'status' => 'active']);
-        $insert(['parent_id' => $portalGuruId, 'title' => 'E-Rapor Sekolah', 'url' => 'http://erapor.sman9-bpp.sch.id:8239', 'icon' => null, 'target' => '_blank', 'sort_order' => 1, 'status' => 'active']);
+        $insert(['parent_id' => $portalGuruId, 'title' => 'E-Rapor Sekolah', 'url' => 'http://erapor.sman20-bpp.sch.id:8239', 'icon' => null, 'target' => '_blank', 'sort_order' => 1, 'status' => 'active']);
         $insert(['parent_id' => $portalGuruId, 'title' => 'Ruang Guru dan Tenaga Kependidikan', 'url' => 'https://guru.kemendikdasmen.go.id', 'icon' => null, 'target' => '_blank', 'sort_order' => 2, 'status' => 'active']);
 
         $galeriId = $insert(['parent_id' => null, 'title' => 'Galeri', 'url' => '#', 'icon' => null, 'target' => '_self', 'sort_order' => 9, 'status' => 'active']);

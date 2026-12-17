@@ -222,7 +222,7 @@
                     </div>
                     <div class="mb-2">
                         <label for="socialTitle" class="form-label small fw-semibold">Judul Postingan *</label>
-                        <input type="text" id="socialTitle" name="title" class="form-control form-control-sm" placeholder="Contoh: Kegiatan Adiwiyata SMAN 9 di Instagram" required>
+                        <input type="text" id="socialTitle" name="title" class="form-control form-control-sm" placeholder="Contoh: Kegiatan Adiwiyata SMAN 20 di Instagram" required>
                     </div>
                     <div class="mb-2">
                         <label for="socialUrl" class="form-label small fw-semibold">Tautan / URL Postingan (Dibuka di tab baru) *</label>

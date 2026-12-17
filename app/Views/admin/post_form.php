@@ -174,7 +174,7 @@
         <div class="modal-content">
             <div class="modal-header text-white" style="background-color:#224820; border-bottom:3px solid #fbbc05;">
                 <h5 class="modal-title fw-bold" id="articlePreviewModalLabel">
-                    <i class="bi bi-eye-fill text-warning me-2"></i>Pratinjau Artikel — SMA Negeri 9 Balikpapan
+                    <i class="bi bi-eye-fill text-warning me-2"></i>Pratinjau Artikel — SMA NEGERI 20 BALIKPAPAN
                 </h5>
                 <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
             </div>

@@ -6,7 +6,7 @@
         <div class="col-12 col-lg-8">
             <div class="card sman9-card shadow-sm p-3 p-md-4">
                 <h4 class="sman9-section-title">Pendaftaran Alumni &amp; Anggota Botanical Library</h4>
-                <p class="small text-muted mb-4">Silakan lengkapi formulir di bawah ini untuk terhubung dalam database alumni SMA Negeri 9 Balikpapan.</p>
+                <p class="small text-muted mb-4">Silakan lengkapi formulir di bawah ini untuk terhubung dalam database alumni SMA NEGERI 20 BALIKPAPAN.</p>
 
                 <?php if (session()->getFlashdata('success')): ?>
                     <div class="alert alert-success small"><?= esc(session()->getFlashdata('success')) ?></div>

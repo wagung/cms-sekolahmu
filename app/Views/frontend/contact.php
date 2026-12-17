@@ -6,7 +6,7 @@
         <div class="col-12 col-lg-8">
             <div class="card sman9-card shadow-sm p-3 p-md-4">
                 <h4 class="sman9-section-title">Hubungi Kami</h4>
-                <p class="small text-muted mb-4">Kirimkan pertanyaan, saran, atau masukan Anda kepada SMA Negeri 9 Balikpapan melalui formulir berikut.</p>
+                <p class="small text-muted mb-4">Kirimkan pertanyaan, saran, atau masukan Anda kepada SMA NEGERI 20 BALIKPAPAN melalui formulir berikut.</p>
 
                 <?php if (session()->getFlashdata('success')): ?>
                     <div class="alert alert-success small"><?= esc(session()->getFlashdata('success')) ?></div>

@@ -16,7 +16,7 @@ class AuthController extends BaseController
 
         $shared = SchoolData::getSharedData();
         return view('auth/login', [
-            'title'    => 'Masuk Pengelola - ' . ($shared['settings']['school_name'] ?? 'SMA Negeri 9 Balikpapan'),
+            'title'    => 'Masuk Pengelola - ' . ($shared['settings']['school_name'] ?? 'SMA NEGERI 20 BALIKPAPAN'),
             'settings' => $shared['settings'],
         ]);
     }
