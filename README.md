@@ -19,14 +19,17 @@ Aplikasi web sekolah modern berbasis **CodeIgniter 4** dan **Bootstrap 5.3** den
    composer install
    ```
 3. Salin file `env` menjadi `.env`, lalu sesuaikan `app.baseURL` dan koneksi database MySQL (`database.default.*`).
-4. Buat database MySQL baru (misalnya `sman9_ci`), lalu jalankan migrasi dan seeder awal:
-   ```bash
-   php spark migrate
-   php spark db:seed SchoolSeeder
-   php spark db:seed MenuSeeder
-   php spark db:seed GtkSeeder
-   php spark db:seed SocialPostSeeder
-   ```
+4. Buat database MySQL baru (misalnya `cms_sekolahmu`), lalu pilih salah satu cara inisialisasi database:
+   - **Cara 1 — Impor langsung di phpMyAdmin / cPanel (Paling Mudah untuk Shared Hosting):**
+     Impor file **[database/cms_sekolahmu.sql](database/cms_sekolahmu.sql)** melalui menu **phpMyAdmin → Import** di cPanel.
+   - **Cara 2 — Melalui CLI (Lokal / VPS):**
+     ```bash
+     php spark migrate
+     php spark db:seed SchoolSeeder
+     php spark db:seed MenuSeeder
+     php spark db:seed GtkSeeder
+     php spark db:seed SocialPostSeeder
+     ```
 5. (Opsional) Jalankan **Setup Wizard** melalui `/install` untuk mengisi identitas sekolah baru sekaligus mereset data sampel, lalu **hapus file wizard** setelah selesai.
 
 ## Akun Bawaan (Seeder)
