@@ -2,6 +2,18 @@
 
 Aplikasi web sekolah modern berbasis **CodeIgniter 4** dan **Bootstrap 5.3** dengan pembagian hak akses (**Administrator** & **Pengelola Web**), tampilan responsif adaptif di semua perangkat, editor **TinyMCE**, manajemen menu dinamis, direktori GTK (impor/ekspor Excel & CSV), galeri Foto/Video/Media Sosial, backup aplikasi & database, serta keamanan yang telah diuji.
 
+## Demo / Uji Coba Online
+- **Halaman Publik:** https://sekolahmu.myapps.ai.id/
+- **Login Portal Admin & Pengelola:** https://sekolahmu.myapps.ai.id/login/
+
+### Akun Login Default (Demo & Seeder)
+| Peran | Username | Kata Sandi |
+| :--- | :--- | :--- |
+| **Administrator** | `admin` | `Admin@SMAN9!2026` |
+| **Pengelola Web** | `pengelola` | `Pengelola@2026!` |
+
+> Segera ubah kata sandi bawaan melalui menu **Profil & Sandi** setelah pemasangan di server produksi Anda.
+
 ## Persyaratan Sistem
 - PHP 8.1+ (diuji pada PHP 8.5 XAMPP) dengan ekstensi `intl`, `mbstring`, `mysqli`, `fileinfo`, `openssl`, `curl`
 - MySQL / MariaDB 10.4+
