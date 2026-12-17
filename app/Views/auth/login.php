@@ -36,7 +36,7 @@
                     <div class="card-body p-4 p-md-5">
                         <div class="text-center mb-4">
                             <img src="<?= base_url($settings['school_logo'] ?? 'assets/img/logo-sman9.svg') ?>" alt="Logo Sekolah" width="76" height="76" class="mb-2">
-                            <h4 class="fw-bold mb-1" style="color:#224820;"><?= esc($settings['school_name'] ?? 'SMA NEGERI 9 BALIKPAPAN') ?></h4>
+                            <h4 class="fw-bold mb-1" style="color:#224820;"><?= esc($settings['school_name'] ?? 'SMA NEGERI 20 BALIKPAPAN') ?></h4>
                             <p class="text-muted small mb-0"><strong>CMS Sekolahmu</strong> — Portal Login Administrator &amp; Pengelola Web</p>
                         </div>
 

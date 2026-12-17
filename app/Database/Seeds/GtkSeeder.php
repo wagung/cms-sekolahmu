@@ -12,11 +12,11 @@ class GtkSeeder extends Seeder
         $rows = [
             [
                 'nik'             => '6471014501750001',
-                'full_name'       => 'Hj. Dayang Suriani, M.Pd., M.MPd.',
-                'gender'          => 'P',
+                'full_name'       => 'Wahyu Agung S.,S.Kom',
+                'gender'          => 'L',
                 'gtk_type'        => 'Guru',
-                'subject_or_role' => 'Kepala Sekolah / Biologi',
-                'photo'           => 'assets/img/kepala-sekolah.svg',
+                'subject_or_role' => 'Kepala Sekolah / Informatika',
+                'photo'           => 'assets/img/avatar-male.svg',
                 'is_active'       => 1,
                 'created_at'      => $now,
                 'updated_at'      => $now,

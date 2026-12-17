@@ -40,23 +40,23 @@ class SchoolSeeder extends Seeder
 
         // 2. Settings
         $settings = [
-            ['setting_key' => 'school_name', 'setting_value' => 'SMA NEGERI 9 BALIKPAPAN', 'setting_group' => 'general', 'updated_at' => $now],
-            ['setting_key' => 'school_tagline', 'setting_value' => "Where Tomorrow's Leaders Come Together", 'setting_group' => 'general', 'updated_at' => $now],
+            ['setting_key' => 'school_name', 'setting_value' => 'SMA NEGERI 20 BALIKPAPAN', 'setting_group' => 'general', 'updated_at' => $now],
+            ['setting_key' => 'school_tagline', 'setting_value' => 'Makan ga makan asal ngumpul', 'setting_group' => 'general', 'updated_at' => $now],
             ['setting_key' => 'school_npsn', 'setting_value' => '30404584', 'setting_group' => 'general', 'updated_at' => $now],
             ['setting_key' => 'school_accreditation', 'setting_value' => 'A (Unggul)', 'setting_group' => 'general', 'updated_at' => $now],
             ['setting_key' => 'school_logo', 'setting_value' => 'assets/img/logo-sman9.svg', 'setting_group' => 'general', 'updated_at' => $now],
-            ['setting_key' => 'school_address', 'setting_value' => 'Jl. Soekarno Hatta Km. 16,5 Kel. Karang Joang, Kec. Balikpapan Utara, Kota Balikpapan, Kalimantan Timur', 'setting_group' => 'contact', 'updated_at' => $now],
+            ['setting_key' => 'school_address', 'setting_value' => 'Jl. Jalan Pokoke Sampai', 'setting_group' => 'contact', 'updated_at' => $now],
             ['setting_key' => 'school_phone', 'setting_value' => '(0542) 860099', 'setting_group' => 'contact', 'updated_at' => $now],
-            ['setting_key' => 'school_email', 'setting_value' => 'taruna.adiwiyata@gmail.com', 'setting_group' => 'contact', 'updated_at' => $now],
-            ['setting_key' => 'principal_name', 'setting_value' => 'Hj. Dayang Suriani, M.Pd., M.MPd.', 'setting_group' => 'principal', 'updated_at' => $now],
+            ['setting_key' => 'school_email', 'setting_value' => 'info@sman20-bpp.sch.id', 'setting_group' => 'contact', 'updated_at' => $now],
+            ['setting_key' => 'principal_name', 'setting_value' => 'Wahyu Agung S.,S.Kom', 'setting_group' => 'principal', 'updated_at' => $now],
             ['setting_key' => 'principal_title', 'setting_value' => 'Kepala Sekolah', 'setting_group' => 'principal', 'updated_at' => $now],
-            ['setting_key' => 'principal_photo', 'setting_value' => 'assets/img/kepala-sekolah.svg', 'setting_group' => 'principal', 'updated_at' => $now],
-            ['setting_key' => 'principal_excerpt', 'setting_value' => 'Assalamu\'alaikum Warahmatullahi Wabarakatuh. Selamat datang di website resmi SMA Negeri 9 Balikpapan, The Botanical Garden Leadership School. Melalui media digital ini kami berkomitmen menghadirkan informasi pendidikan yang transparan, cepat, dan inspiratif.', 'setting_group' => 'principal', 'updated_at' => $now],
-            ['setting_key' => 'principal_welcome', 'setting_value' => '<p>Assalamu\'alaikum Warahmatullahi Wabarakatuh, Salam Sejahtera untuk kita semua.</p><p>Puji syukur ke hadirat Tuhan Yang Maha Esa atas limpahan rahmat dan karunia-Nya sehingga website resmi <strong>SMA Negeri 9 Balikpapan</strong> hadir sebagai jendela informasi bagi seluruh civitas akademika, orang tua peserta didik, alumni, dan masyarakat luas.</p><p>Sebagai <em>The Botanical Garden Leadership School</em> yang berakreditasi A dan menerapkan Kurikulum Merdeka, SMA Negeri 9 Balikpapan terus berinovasi dalam membentuk generasi muda yang beriman, berkarakter kepemimpinan, unggul dalam prestasi akademik maupun non-akademik, serta peduli terhadap kelestarian lingkungan hidup.</p><p>Semoga kehadiran portal ini dapat mempererat sinergi antara sekolah, orang tua, dan masyarakat. Terima kasih.</p><p>Wassalamu\'alaikum Warahmatullahi Wabarakatuh.</p>', 'setting_group' => 'principal', 'updated_at' => $now],
+            ['setting_key' => 'principal_photo', 'setting_value' => 'assets/img/avatar-male.svg', 'setting_group' => 'principal', 'updated_at' => $now],
+            ['setting_key' => 'principal_excerpt', 'setting_value' => 'Assalamu\'alaikum Warahmatullahi Wabarakatuh. Selamat datang di website resmi SMA Negeri 20 Balikpapan. Melalui media digital ini kami berkomitmen menghadirkan informasi pendidikan yang transparan, cepat, dan inspiratif.', 'setting_group' => 'principal', 'updated_at' => $now],
+            ['setting_key' => 'principal_welcome', 'setting_value' => '<p>Assalamu\'alaikum Warahmatullahi Wabarakatuh, Salam Sejahtera untuk kita semua.</p><p>Puji syukur ke hadirat Tuhan Yang Maha Esa atas limpahan rahmat dan karunia-Nya sehingga website resmi <strong>SMA Negeri 20 Balikpapan</strong> hadir sebagai jendela informasi bagi seluruh civitas akademika, orang tua peserta didik, alumni, dan masyarakat luas.</p><p>Dengan semangat kebersamaan <em>"Makan ga makan asal ngumpul"</em>, SMA Negeri 20 Balikpapan terus berinovasi dalam membentuk generasi muda yang beriman, berkarakter kepemimpinan, unggul dalam prestasi akademik maupun non-akademik, serta peduli terhadap lingkungan sekitar.</p><p>Semoga kehadiran portal ini dapat mempererat sinergi antara sekolah, orang tua, dan masyarakat. Terima kasih.</p><p>Wassalamu\'alaikum Warahmatullahi Wabarakatuh.</p>', 'setting_group' => 'principal', 'updated_at' => $now],
             ['setting_key' => 'social_facebook', 'setting_value' => 'https://facebook.com', 'setting_group' => 'social', 'updated_at' => $now],
             ['setting_key' => 'social_instagram', 'setting_value' => 'https://instagram.com', 'setting_group' => 'social', 'updated_at' => $now],
             ['setting_key' => 'social_youtube', 'setting_value' => 'https://youtube.com', 'setting_group' => 'social', 'updated_at' => $now],
-            ['setting_key' => 'footer_copyright', 'setting_value' => 'Copyright © 2020 - 2026 SMA NEGERI 9 BALIKPAPAN. All rights reserved.', 'setting_group' => 'general', 'updated_at' => $now],
+            ['setting_key' => 'footer_copyright', 'setting_value' => 'Copyright © 2020 - 2026 SMA NEGERI 20 BALIKPAPAN. All rights reserved.', 'setting_group' => 'general', 'updated_at' => $now],
         ];
         $this->db->table('settings')->insertBatch($settings);
 
@@ -78,10 +78,10 @@ class SchoolSeeder extends Seeder
         $posts = [
             // Static Pages
             [
-                'title'        => 'Profil SMA Negeri 9 Balikpapan',
+                'title'        => 'Profil SMA Negeri 20 Balikpapan',
                 'slug'         => 'profil',
-                'excerpt'      => 'Profil lengkap SMA Negeri 9 Balikpapan sebagai The Botanical Garden Leadership School.',
-                'content'      => '<h3>The Botanical Garden Leadership School</h3><p>SMA Negeri 9 Balikpapan merupakan salah satu sekolah menengah atas negeri unggulan di Kota Balikpapan, Kalimantan Timur yang berlokasi di Jl. Soekarno Hatta Km. 16,5, Kelurahan Karang Joang, Kecamatan Balikpapan Utara.</p><p>Dengan mengusung konsep <strong>Botanical Garden School</strong>, lingkungan belajar di SMA Negeri 9 Balikpapan dirancang asri, hijau, dan mendukung pembelajaran berbasis lingkungan serta kepemimpinan siswa.</p><ul><li><strong>NPSN:</strong> 30404584</li><li><strong>Akreditasi:</strong> A (Unggul)</li><li><strong>Kurikulum:</strong> Kurikulum Merdeka</li><li><strong>Status:</strong> Sekolah Negeri / Adiwiyata Mandiri</li></ul>',
+                'excerpt'      => 'Profil lengkap SMA Negeri 20 Balikpapan.',
+                'content'      => '<h3>SMA Negeri 20 Balikpapan</h3><p>SMA Negeri 20 Balikpapan merupakan sekolah menengah atas negeri yang berlokasi di Jl. Jalan Pokoke Sampai dengan slogan kebersamaan <strong>Makan ga makan asal ngumpul</strong>.</p><ul><li><strong>Kepala Sekolah:</strong> Wahyu Agung S.,S.Kom</li><li><strong>NPSN:</strong> 30404584</li><li><strong>Akreditasi:</strong> A (Unggul)</li><li><strong>Kurikulum:</strong> Kurikulum Merdeka</li><li><strong>Alamat:</strong> Jl. Jalan Pokoke Sampai</li></ul>',
                 'post_type'    => 'page',
                 'category_id'  => null,
                 'tags'         => 'Profil,Sekolah',
@@ -110,7 +110,7 @@ class SchoolSeeder extends Seeder
                 'updated_at'   => $now,
             ],
             [
-                'title'        => 'Prestasi Guru SMA Negeri 9 Balikpapan',
+                'title'        => 'Prestasi Guru SMA Negeri 20 Balikpapan',
                 'slug'         => 'prestasi-guru',
                 'excerpt'      => 'Direktori prestasi pendidik SMA Negeri 9 Balikpapan di tingkat kota, provinsi, dan nasional.',
                 'content'      => '<p>Berikut adalah daftar prestasi membanggakan yang diraih oleh Bapak/Ibu Guru SMA Negeri 9 Balikpapan:</p><ul><li><strong>Juara 1 GTK Inovatif Tingkat Provinsi Kalimantan Timur 2026</strong> — Bidang Pembelajaran Berbasis Lingkungan.</li><li><strong>Finalis Apresiasi Guru dan Tenaga Kependidikan Nasional</strong> — Kemendikdasmen RI.</li><li><strong>Guru Penggerak &amp; Fasilitator Kurikulum Merdeka</strong> — Kota Balikpapan.</li></ul>',
@@ -126,7 +126,7 @@ class SchoolSeeder extends Seeder
                 'updated_at'   => $now,
             ],
             [
-                'title'        => 'Prestasi Tenaga Kependidikan SMA Negeri 9 Balikpapan',
+                'title'        => 'Prestasi Tenaga Kependidikan SMA Negeri 20 Balikpapan',
                 'slug'         => 'prestasi-tenaga-kependidikan',
                 'excerpt'      => 'Direktori prestasi tenaga kependidikan SMA Negeri 9 Balikpapan.',
                 'content'      => '<p>Tenaga Kependidikan SMA Negeri 9 Balikpapan aktif berinovasi dalam layanan administrasi dan perpustakaan digital:</p><ul><li><strong>Juara 2 Pustakawan Berprestasi Tingkat Kota Balikpapan</strong> — Pengelolaan Botanical Library.</li><li><strong>Penghargaan Tata Usaha Digital Terbaik</strong> — Dinas Pendidikan dan Kebudayaan Provinsi Kalimantan Timur.</li></ul>',
@@ -142,7 +142,7 @@ class SchoolSeeder extends Seeder
                 'updated_at'   => $now,
             ],
             [
-                'title'        => 'Prestasi Murid SMA Negeri 9 Balikpapan',
+                'title'        => 'Prestasi Murid SMA Negeri 20 Balikpapan',
                 'slug'         => 'prestasi-murid',
                 'excerpt'      => 'Direktori prestasi siswa SMA Negeri 9 Balikpapan di bidang sains, seni, dan olahraga.',
                 'content'      => '<p>Peserta didik SMA Negeri 9 Balikpapan terus mengukir prestasi membanggakan di berbagai ajang kompetisi:</p><ul><li><strong>Medali Emas Olimpiade Sains Nasional (OSN) Tingkat Kota</strong> — Bidang Biologi &amp; Kebumian.</li><li><strong>Juara 1 Lomba Karya Tulis Ilmiah Lingkungan Hidup Kaltim</strong> — Tim Riset Adiwiyata SMAN 9.</li><li><strong>Juara Umum Lomba Paskibra &amp; Pramuka Penegak</strong> — Tingkat Provinsi Kalimantan Timur.</li></ul>',
@@ -245,8 +245,8 @@ class SchoolSeeder extends Seeder
         // 5. Sliders
         $sliders = [
             [
-                'title'      => 'Struktur Organisasi SMA Negeri 9 Balikpapan',
-                'caption'    => 'Sinergi Pimpinan, Pendidik, dan Tenaga Kependidikan SMA Negeri 9 Balikpapan',
+                'title'      => 'Struktur Organisasi SMA Negeri 20 Balikpapan',
+                'caption'    => 'Sinergi Pimpinan, Pendidik, dan Tenaga Kependidikan SMA Negeri 20 Balikpapan',
                 'image'      => 'assets/img/slider-1.svg',
                 'link_url'   => '/read/profil',
                 'sort_order' => 1,
@@ -295,8 +295,8 @@ class SchoolSeeder extends Seeder
 
         // 7. Photo Album & Photos
         $this->db->table('photo_albums')->insert([
-            'title'       => 'SERTIJAB KEPALA SEKOLAH & KEGIATAN ADIWIYATA SMAN 9 BALIKPAPAN',
-            'slug'        => 'sertijab-kepala-sekolah-sman9',
+            'title'       => 'KEGIATAN RESMI & PENGHIJAUAN SMA NEGERI 20 BALIKPAPAN',
+            'slug'        => 'kegiatan-resmi-sman20-balikpapan',
             'description' => 'Dokumentasi kegiatan resmi serah terima jabatan kepala sekolah serta penghijauan lingkungan Botanical Garden School.',
             'cover_image' => 'assets/img/slider-2.svg',
             'author_id'   => $adminId,
@@ -327,9 +327,9 @@ class SchoolSeeder extends Seeder
         // 8. Videos
         $this->db->table('videos')->insertBatch([
             [
-                'title'       => 'Profil SMA Negeri 9 Balikpapan - The Botanical Garden Leadership School',
+                'title'       => 'Profil SMA Negeri 20 Balikpapan',
                 'youtube_id'  => '2AYRAsqoNhU',
-                'description' => 'Video profil resmi dan kegiatan unggulan SMA Negeri 9 Balikpapan.',
+                'description' => 'Video profil resmi dan kegiatan unggulan SMA Negeri 20 Balikpapan.',
                 'author_id'   => $adminId,
                 'is_active'   => 1,
                 'created_at'  => $now,

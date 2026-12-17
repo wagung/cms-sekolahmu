@@ -15,10 +15,10 @@ class SocialPostSeeder extends Seeder
         $rows = [
             [
                 'platform'   => 'Instagram',
-                'title'      => 'Aksi Penanaman Pohon Adiwiyata Botanical Garden School',
-                'post_url'   => 'https://www.instagram.com/sman9balikpapan/',
+                'title'      => 'Aksi Penanaman Pohon Adiwiyata SMA Negeri 20 Balikpapan',
+                'post_url'   => 'https://www.instagram.com/',
                 'thumbnail'  => 'assets/img/slider-2.svg',
-                'caption'    => 'Dokumentasi kegiatan penghijauan dan edukasi lingkungan hidup bersama duta Adiwiyata SMA Negeri 9 Balikpapan.',
+                'caption'    => 'Dokumentasi kegiatan penghijauan dan edukasi lingkungan hidup bersama siswa SMA Negeri 20 Balikpapan.',
                 'posted_at'  => '2026-12-05',
                 'author_id'  => $authorId,
                 'is_active'  => 1,
@@ -27,10 +27,10 @@ class SocialPostSeeder extends Seeder
             ],
             [
                 'platform'   => 'TikTok',
-                'title'      => 'Keseruan Class Meeting & Pentas Seni Pelajar SMAN 9 Balikpapan',
-                'post_url'   => 'https://www.tiktok.com/@sman9balikpapan',
+                'title'      => 'Keseruan Class Meeting & Pentas Seni Pelajar SMA Negeri 20 Balikpapan',
+                'post_url'   => 'https://www.tiktok.com/',
                 'thumbnail'  => 'assets/img/news-default.svg',
-                'caption'    => 'Cuplikan video pendek kreativitas ekstrakurikuler, seni tari, dan semangat kolaborasi siswa SMAN 9 Balikpapan.',
+                'caption'    => 'Cuplikan video pendek kreativitas ekstrakurikuler, seni tari, dan semangat kolaborasi siswa SMA Negeri 20 Balikpapan.',
                 'posted_at'  => '2026-12-04',
                 'author_id'  => $authorId,
                 'is_active'  => 1,

@@ -7,7 +7,7 @@
         <img src="<?= base_url($settings['principal_photo'] ?? 'assets/img/kepala-sekolah.svg') ?>" alt="<?= esc($settings['principal_name'] ?? 'Kepala Sekolah') ?>" class="card-img-top img-fluid w-100" style="height:auto; display:block;">
         <div class="card-body">
             <div class="text-center mb-2">
-                <h6 class="fw-bold mb-0"><?= esc($settings['principal_name'] ?? 'Hj. Dayang Suriani, M.Pd., M.MPd.') ?></h6>
+                <h6 class="fw-bold mb-0"><?= esc($settings['principal_name'] ?? 'Wahyu Agung S.,S.Kom') ?></h6>
                 <div class="small text-muted">- <?= esc($settings['principal_title'] ?? 'Kepala Sekolah') ?> -</div>
             </div>
             <p class="card-text small mb-3"><?= esc($settings['principal_excerpt'] ?? '') ?></p>

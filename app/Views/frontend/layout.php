@@ -22,8 +22,8 @@
                 <a href="<?= base_url('/') ?>" class="d-flex align-items-center text-decoration-none gap-3">
                     <img src="<?= base_url($settings['school_logo'] ?? 'assets/img/logo-sman9.svg') ?>" alt="Logo Sekolah" width="68" height="68" class="rounded-circle bg-white p-1 shadow-sm flex-shrink-0">
                     <div>
-                        <div class="sman9-brand-title text-uppercase"><?= esc($settings['school_name'] ?? 'SMA NEGERI 9 BALIKPAPAN') ?></div>
-                        <div class="sman9-brand-tagline"><?= esc($settings['school_tagline'] ?? "Where Tomorrow's Leaders Come Together") ?></div>
+                        <div class="sman9-brand-title text-uppercase"><?= esc($settings['school_name'] ?? 'SMA NEGERI 20 BALIKPAPAN') ?></div>
+                        <div class="sman9-brand-tagline"><?= esc($settings['school_tagline'] ?? 'Makan ga makan asal ngumpul') ?></div>
                     </div>
                 </a>
             </div>
@@ -148,7 +148,7 @@
         <div class="row g-4">
             <div class="col-12 col-md-4">
                 <h5>Hubungi Kami</h5>
-                <p class="fw-bold mb-1"><?= esc($settings['school_name'] ?? 'SMA NEGERI 9 BALIKPAPAN') ?></p>
+                <p class="fw-bold mb-1"><?= esc($settings['school_name'] ?? 'SMA NEGERI 20 BALIKPAPAN') ?></p>
                 <p class="small mb-2"><i class="bi bi-geo-alt-fill text-warning me-2"></i><?= esc($settings['school_address'] ?? '') ?></p>
                 <p class="small mb-2"><i class="bi bi-telephone-fill text-warning me-2"></i><?= esc($settings['school_phone'] ?? '') ?></p>
                 <p class="small mb-0"><i class="bi bi-envelope-fill text-warning me-2"></i><?= esc($settings['school_email'] ?? '') ?></p>
@@ -180,7 +180,7 @@
 <!-- Secondary Copyright Footer -->
 <div class="sman9-footer-bottom py-3">
     <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
-        <div><?= esc($settings['footer_copyright'] ?? 'Copyright © 2020 - 2026 SMA NEGERI 9 BALIKPAPAN. All rights reserved.') ?></div>
+        <div><?= esc($settings['footer_copyright'] ?? 'Copyright © 2020 - 2026 SMA NEGERI 20 BALIKPAPAN. All rights reserved.') ?></div>
         <div>Powered by <span class="text-warning fw-semibold">CMS Sekolahmu v1.0.0</span></div>
     </div>
 </div>
