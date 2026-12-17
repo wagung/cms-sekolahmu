@@ -181,7 +181,7 @@
 <div class="sman9-footer-bottom py-3">
     <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 text-center text-md-start">
         <div><?= esc($settings['footer_copyright'] ?? 'Copyright © 2020 - 2026 SMA NEGERI 9 BALIKPAPAN. All rights reserved.') ?></div>
-        <div>Powered by <span class="text-warning fw-semibold">CMS Sekolahmu</span></div>
+        <div>Powered by <span class="text-warning fw-semibold">CMS Sekolahmu v1.0.0</span></div>
     </div>
 </div>
 

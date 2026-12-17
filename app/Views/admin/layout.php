@@ -32,7 +32,7 @@ $adminSchoolLogo = $logoRow['setting_value'] ?? 'assets/img/logo-sman9.svg';
         <a href="<?= base_url('admin/dashboard') ?>" class="d-flex align-items-center text-white text-decoration-none gap-2 pb-3 mb-2 border-bottom border-secondary">
             <img src="<?= base_url($adminSchoolLogo) ?>" width="40" height="40" class="rounded-circle bg-white p-1 object-fit-contain" alt="Logo">
             <div>
-                <div class="fw-bold small text-warning">CMS SEKOLAHMU</div>
+                <div class="fw-bold small text-warning">CMS SEKOLAHMU <span class="badge text-bg-warning text-dark ms-1" style="font-size:0.65rem;">v1.0.0</span></div>
                 <div style="font-size:0.72rem;" class="text-light opacity-75"><?= $isAdmin ? 'Panel Administrator' : 'Panel Pengelola Web' ?></div>
             </div>
         </a>

@@ -1,5 +1,6 @@
 {
     "name": "cms-sekolahmu/app",
+    "version": "1.0.0",
     "description": "CMS Sekolahmu - Aplikasi Web Sekolah berbasis CodeIgniter 4 dan Bootstrap 5.3",
     "license": "MIT",
     "type": "project",
